@@ -15,7 +15,7 @@ An evaluation corpus for personalized news summarization, built on PENS and DT-P
 | `geval_definitions.txt` | definitions of coherence, consistency, fluency and relevance |
 | `personalization_judge.txt` | prompt for scoring a summary against the user's interest profile |
 
-### `source/`
+### `src/perspect/`
 
 | File | Content |
 |---|---|
